@@ -7,11 +7,11 @@ import java.util.List;
 
 @AllArgsConstructor
 @Getter
-public class RecipeDetailsResponse {
+public class RecipeDetailsResponseDTO {
 
     private final String id;
     private final String name;
     private final String imageUrl;
     private final String instructions;
-    private final List<IngredientResponse> ingredients;
+    private final List<IngredientResponseDTO> ingredients;
 }

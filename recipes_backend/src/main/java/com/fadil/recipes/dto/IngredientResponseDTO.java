@@ -5,9 +5,8 @@ import lombok.Getter;
 
 @AllArgsConstructor
 @Getter
-public class RecipeSummaryResponse {
+public class IngredientResponseDTO {
 
-    private final String id;
     private final String name;
-    private final String imageUrl;
+    private final String measure;
 }
