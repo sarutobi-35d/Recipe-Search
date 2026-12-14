@@ -26,10 +26,12 @@ public class MealDbClient {
 
     public MealDbResponseDTO filterByIngredient(String ingredient){
 
+        String formatted = ingredient.trim().replaceAll("\\s+", "_");
+
         return restClient.get()
                 .uri(uriBuilder -> uriBuilder
                         .path("/filter.php")
-                        .queryParam("i", ingredient)
+                        .queryParam("i", formatted)
                         .build())
                 .retrieve()
                 .body(MealDbResponseDTO.class);
